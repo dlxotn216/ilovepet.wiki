@@ -17,3 +17,7 @@
 2. plugins -> 하단에 install jetbrains plugin -> lombok 입력 후 설치 및 인텔리제이 재시작
 3. ctrl+shift+f9(Debug모드) 로 실행해서 로컬 테스트
 4. default는 localhost:8000임
+
+(5) Optional -> 데이터베이스 연결
+1. HeidiSQL 같은 관리도구 없는 경우 인텔리제이 우측 Databse 탭 틀릭
+2. 데이터베이스 관리 위키를 참조하여 필요한 정보 입력 후 Connection 연결 가능
